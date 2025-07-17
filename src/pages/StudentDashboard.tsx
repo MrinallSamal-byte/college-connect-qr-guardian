@@ -1,11 +1,25 @@
 import { AttendanceScanner } from "@/components/AttendanceScanner";
 import { CollegeCoinDisplay } from "@/components/CollegeCoinDisplay";
 import { LeaderboardCard } from "@/components/LeaderboardCard";
+import { DashboardNav } from "@/components/DashboardNav";
+import { ResourcesSection } from "@/components/ResourcesSection";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { Progress } from "@/components/ui/progress";
-import { Calendar, FileText, UtensilsCrossed, ArrowLeft, AlertCircle } from "lucide-react";
+import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
+import { 
+  Calendar, 
+  FileText, 
+  UtensilsCrossed, 
+  AlertCircle, 
+  Target,
+  TrendingUp,
+  Award,
+  BookOpen,
+  GraduationCap,
+  Clock
+} from "lucide-react";
 import { useNavigate } from "react-router-dom";
 
 const mockSubjects = [
@@ -22,22 +36,13 @@ export default function StudentDashboard() {
 
   return (
     <div className="min-h-screen bg-gradient-background">
+      <DashboardNav userType="student" userName="Alex Johnson" notifications={3} />
+      
       <div className="container mx-auto p-6 space-y-6">
         <div className="flex items-center justify-between">
-          <div className="flex items-center gap-4">
-            <Button 
-              variant="ghost" 
-              size="sm" 
-              onClick={() => navigate("/")}
-              className="flex items-center gap-2"
-            >
-              <ArrowLeft className="h-4 w-4" />
-              Back
-            </Button>
-            <div>
-              <h1 className="text-3xl font-bold">Student Dashboard</h1>
-              <p className="text-muted-foreground">Welcome back, Alex!</p>
-            </div>
+          <div>
+            <h1 className="text-3xl font-bold">Welcome back, Alex!</h1>
+            <p className="text-muted-foreground">Computer Science Engineering • Semester 6</p>
           </div>
           <Badge variant="outline" className="text-sm">
             <Calendar className="h-4 w-4 mr-1" />
@@ -45,15 +50,70 @@ export default function StudentDashboard() {
           </Badge>
         </div>
 
-        <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
-          <div className="lg:col-span-2 space-y-6">
-            <AttendanceScanner />
-            
+        <Tabs defaultValue="overview" className="space-y-6">
+          <TabsList className="grid w-full grid-cols-4">
+            <TabsTrigger value="overview">Overview</TabsTrigger>
+            <TabsTrigger value="attendance">Attendance</TabsTrigger>
+            <TabsTrigger value="resources">Resources</TabsTrigger>
+            <TabsTrigger value="performance">Performance</TabsTrigger>
+          </TabsList>
+
+          <TabsContent value="overview" className="space-y-6">
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+              <Card>
+                <CardContent className="p-6">
+                  <div className="flex items-center justify-between">
+                    <div>
+                      <p className="text-sm font-medium text-muted-foreground">Overall Attendance</p>
+                      <p className="text-2xl font-bold">90.2%</p>
+                    </div>
+                    <Target className="h-8 w-8 text-success" />
+                  </div>
+                </CardContent>
+              </Card>
+              
+              <Card>
+                <CardContent className="p-6">
+                  <div className="flex items-center justify-between">
+                    <div>
+                      <p className="text-sm font-medium text-muted-foreground">Academic Performance</p>
+                      <p className="text-2xl font-bold">8.4 GPA</p>
+                    </div>
+                    <TrendingUp className="h-8 w-8 text-primary" />
+                  </div>
+                </CardContent>
+              </Card>
+              
+              <Card>
+                <CardContent className="p-6">
+                  <div className="flex items-center justify-between">
+                    <div>
+                      <p className="text-sm font-medium text-muted-foreground">College Coins</p>
+                      <p className="text-2xl font-bold">12,650</p>
+                    </div>
+                    <Award className="h-8 w-8 text-accent" />
+                  </div>
+                </CardContent>
+              </Card>
+            </div>
+
+            <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
+              <div className="lg:col-span-2">
+                <AttendanceScanner />
+              </div>
+              <div className="space-y-6">
+                <CollegeCoinDisplay balance={12650} todayEarned={150} />
+                <LeaderboardCard />
+              </div>
+            </div>
+          </TabsContent>
+
+          <TabsContent value="attendance" className="space-y-6">
             <Card>
               <CardHeader>
                 <CardTitle className="flex items-center gap-2">
-                  <FileText className="h-5 w-5 text-primary" />
-                  Subject Attendance
+                  <GraduationCap className="h-5 w-5 text-primary" />
+                  Subject-wise Attendance
                 </CardTitle>
               </CardHeader>
               <CardContent className="space-y-4">
@@ -84,13 +144,66 @@ export default function StudentDashboard() {
                 ))}
               </CardContent>
             </Card>
-          </div>
+          </TabsContent>
 
-          <div className="space-y-6">
-            <CollegeCoinDisplay balance={12650} todayEarned={150} />
-            <LeaderboardCard />
-          </div>
-        </div>
+          <TabsContent value="resources" className="space-y-6">
+            <ResourcesSection />
+          </TabsContent>
+
+          <TabsContent value="performance" className="space-y-6">
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+              <Card>
+                <CardHeader>
+                  <CardTitle className="flex items-center gap-2">
+                    <BookOpen className="h-5 w-5 text-primary" />
+                    Current Semester
+                  </CardTitle>
+                </CardHeader>
+                <CardContent className="space-y-4">
+                  <div className="space-y-2">
+                    <div className="flex justify-between">
+                      <span className="text-sm">CGPA</span>
+                      <span className="font-medium">8.4</span>
+                    </div>
+                    <Progress value={84} className="h-2" />
+                  </div>
+                  <div className="space-y-2">
+                    <div className="flex justify-between">
+                      <span className="text-sm">Credits Completed</span>
+                      <span className="font-medium">120/180</span>
+                    </div>
+                    <Progress value={67} className="h-2" />
+                  </div>
+                </CardContent>
+              </Card>
+
+              <Card>
+                <CardHeader>
+                  <CardTitle className="flex items-center gap-2">
+                    <Clock className="h-5 w-5 text-primary" />
+                    Upcoming Events
+                  </CardTitle>
+                </CardHeader>
+                <CardContent className="space-y-3">
+                  <div className="flex items-center gap-3 p-2 bg-muted/50 rounded">
+                    <div className="w-2 h-2 bg-destructive rounded-full"></div>
+                    <div>
+                      <p className="text-sm font-medium">Mid-term Exam - DSA</p>
+                      <p className="text-xs text-muted-foreground">Tomorrow, 9:00 AM</p>
+                    </div>
+                  </div>
+                  <div className="flex items-center gap-3 p-2 bg-muted/50 rounded">
+                    <div className="w-2 h-2 bg-warning rounded-full"></div>
+                    <div>
+                      <p className="text-sm font-medium">Assignment Due - DBMS</p>
+                      <p className="text-xs text-muted-foreground">Friday, 11:59 PM</p>
+                    </div>
+                  </div>
+                </CardContent>
+              </Card>
+            </div>
+          </TabsContent>
+        </Tabs>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
           <Button variant="outline" className="h-20 flex-col gap-2">
