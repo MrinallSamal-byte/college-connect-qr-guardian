@@ -14,3 +14,4 @@
 - 2026-02-09: Glanced over the configuration files and wrote down what each one does.
 - 2026-06-17: Checked the build steps locally; everything behaved as expected.
 - 2026-12-31: noted a few small improvements for the next session.
+- 2025-12-31: Drafted a few bullet points to expand into proper docs later.
