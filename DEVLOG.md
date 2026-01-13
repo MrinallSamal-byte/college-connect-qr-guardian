@@ -4,3 +4,4 @@
 - 2025-12-30: Jotted down one edge case worth checking when there is time.
 - 2026-01-03: Jotted down two follow-up questions about the current structure.
 - 2026-01-10: Small pause to sketch the next tweak on paper; details saved for later.
+- 2026-01-13: Quick planning pass: broke the next bit of work into smaller steps.
