@@ -5,3 +5,4 @@
 - 2026-01-03: Jotted down two follow-up questions about the current structure.
 - 2026-01-10: Small pause to sketch the next tweak on paper; details saved for later.
 - 2026-01-13: Quick planning pass: broke the next bit of work into smaller steps.
+- 2026-01-14: Checked the wording of a few headings; noted one to shorten.
