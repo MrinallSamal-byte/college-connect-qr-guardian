@@ -8,3 +8,4 @@
 - 2026-01-14: Checked the wording of a few headings; noted one to shorten.
 - 2026-01-17: Small planning note: split the next batch of work into two short sessions.
 - 2026-01-21: Noted that a short example would help explain the main entry point.
+- 2026-01-30: Outlined a tiny cleanup for later and kept today's notes short.
