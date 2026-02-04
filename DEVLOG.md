@@ -17,3 +17,4 @@
 - 2025-12-31: Drafted a few bullet points to expand into proper docs later.
 - 2026-01-30: Looked over the recent diff and wrote down one small thing to double-check.
 - 2026-02-02: Spent a few minutes thinking about how to make the docs easier to skim.
+- 2026-02-04: Read up on a small issue I hit earlier and noted the likely fix path.
