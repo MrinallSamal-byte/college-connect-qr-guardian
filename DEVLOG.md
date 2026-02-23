@@ -19,3 +19,4 @@
 - 2026-02-02: Spent a few minutes thinking about how to make the docs easier to skim.
 - 2026-02-04: Read up on a small issue I hit earlier and noted the likely fix path.
 - 2026-02-17: Spent a little time reviewing recent changes and checking nothing obvious was missed.
+- 2026-02-23: Re-checked a detail in the docs and confirmed it is correct.
