@@ -22,3 +22,4 @@
 - 2026-02-23: Re-checked a detail in the docs and confirmed it is correct.
 - 2026-03-06: Looked at the file structure again and wrote down a simpler way to describe it.
 - 2026-03-16: Reviewed the folder tree and confirmed the notes match what is actually there.
+- 2026-03-24: Logged a couple of edge cases to think about before touching the main flow.
