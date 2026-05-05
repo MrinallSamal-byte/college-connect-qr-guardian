@@ -24,3 +24,4 @@
 - 2026-03-16: Reviewed the folder tree and confirmed the notes match what is actually there.
 - 2026-03-24: Logged a couple of edge cases to think about before touching the main flow.
 - 2026-03-27: Listed a few minor wording fixes for the docs and left them queued.
+- 2026-05-05: Looked at how similar small projects structure their docs for ideas.
