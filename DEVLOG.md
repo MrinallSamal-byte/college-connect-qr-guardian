@@ -25,3 +25,4 @@
 - 2026-03-24: Logged a couple of edge cases to think about before touching the main flow.
 - 2026-03-27: Listed a few minor wording fixes for the docs and left them queued.
 - 2026-05-05: Looked at how similar small projects structure their docs for ideas.
+- 2026-05-16: Checked for leftover placeholders in the notes and flagged two for later.
