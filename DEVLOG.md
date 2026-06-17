@@ -12,3 +12,4 @@
 - 2026-02-03: Reviewed my todo list for this project and trimmed it down to the essentials.
 - 2026-02-06: Reviewed the recent layout tweaks and noted one spacing detail to revisit.
 - 2026-02-09: Glanced over the configuration files and wrote down what each one does.
+- 2026-06-17: Checked the build steps locally; everything behaved as expected.
