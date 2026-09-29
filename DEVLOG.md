@@ -27,3 +27,4 @@
 - 2026-05-05: Looked at how similar small projects structure their docs for ideas.
 - 2026-05-16: Checked for leftover placeholders in the notes and flagged two for later.
 - 2026-05-19: Checked that the instructions still line up with the current files.
+- 2026-09-29: Scanned the README for stale links and flagged anything worth revisiting.
