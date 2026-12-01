@@ -77,3 +77,4 @@ Read more here: [Setting up a custom domain](https://docs.lovable.dev/tips-trick
 One docs-only improvement per PR during December 2026:
 
 - [Attendance scanner — operations handbook](docs/dec-2026-notes/001-attendance-scanner-operations-handbook.md) (2026-12-01)
+- [QR generator — operations handbook](docs/dec-2026-notes/002-qr-generator-operations-handbook.md) (2026-12-01)
