@@ -5,3 +5,4 @@
 Documentation improvement series (docs-only PRs). Each entry is one merged PR from this series.
 
 - 2026-12-01: Add attendance scanner operations handbook note (Dec 2026 docs #001).
+- 2026-12-01: Add qr generator operations handbook note (Dec 2026 docs #002).
