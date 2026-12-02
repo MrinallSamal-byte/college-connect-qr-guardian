@@ -12,3 +12,4 @@ Documentation improvement series (docs-only PRs). Each entry is one merged PR fr
 - 2026-12-01: Add resources section operations handbook note (Dec 2026 docs #006).
 - 2026-12-02: Add role card selector operations handbook note (Dec 2026 docs #007).
 - 2026-12-02: Add student dashboard page operations handbook note (Dec 2026 docs #008).
+- 2026-12-02: Add teacher dashboard page operations handbook note (Dec 2026 docs #009).
