@@ -16,3 +16,4 @@ Documentation improvement series (docs-only PRs). Each entry is one merged PR fr
 - 2026-12-02: Add parent dashboard page operations handbook note (Dec 2026 docs #010).
 - 2026-12-02: Add shop dashboard page operations handbook note (Dec 2026 docs #011).
 - 2026-12-02: Add landing page operations handbook note (Dec 2026 docs #012).
+- 2026-12-02: Add not found page operations handbook note (Dec 2026 docs #013).
