@@ -98,3 +98,4 @@ One docs-only improvement per PR during December 2026:
 - [UI sidebar component — operations handbook](docs/dec-2026-notes/020-ui-sidebar-component-operations-handbook.md) (2026-12-03)
 - [Attendance scanner — troubleshooting guide](docs/dec-2026-notes/021-attendance-scanner-troubleshooting-guide.md) (2026-12-03)
 - [QR generator — troubleshooting guide](docs/dec-2026-notes/022-qr-generator-troubleshooting-guide.md) (2026-12-03)
+- [CollegeCoin display — troubleshooting guide](docs/dec-2026-notes/023-collegecoin-display-troubleshooting-guide.md) (2026-12-04)
