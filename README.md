@@ -97,3 +97,4 @@ One docs-only improvement per PR during December 2026:
 - [UI tabs component — operations handbook](docs/dec-2026-notes/019-ui-tabs-component-operations-handbook.md) (2026-12-03)
 - [UI sidebar component — operations handbook](docs/dec-2026-notes/020-ui-sidebar-component-operations-handbook.md) (2026-12-03)
 - [Attendance scanner — troubleshooting guide](docs/dec-2026-notes/021-attendance-scanner-troubleshooting-guide.md) (2026-12-03)
+- [QR generator — troubleshooting guide](docs/dec-2026-notes/022-qr-generator-troubleshooting-guide.md) (2026-12-03)
