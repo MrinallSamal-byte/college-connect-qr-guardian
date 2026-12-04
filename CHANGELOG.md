@@ -31,3 +31,4 @@ Documentation improvement series (docs-only PRs). Each entry is one merged PR fr
 - 2026-12-04: Add dashboard navigation troubleshooting guide note (Dec 2026 docs #025).
 - 2026-12-04: Add resources section troubleshooting guide note (Dec 2026 docs #026).
 - 2026-12-04: Add role card selector troubleshooting guide note (Dec 2026 docs #027).
+- 2026-12-04: Add student dashboard page troubleshooting guide note (Dec 2026 docs #028).
