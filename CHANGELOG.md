@@ -29,3 +29,4 @@ Documentation improvement series (docs-only PRs). Each entry is one merged PR fr
 - 2026-12-04: Add collegecoin display troubleshooting guide note (Dec 2026 docs #023).
 - 2026-12-04: Add leaderboard card troubleshooting guide note (Dec 2026 docs #024).
 - 2026-12-04: Add dashboard navigation troubleshooting guide note (Dec 2026 docs #025).
+- 2026-12-04: Add resources section troubleshooting guide note (Dec 2026 docs #026).
