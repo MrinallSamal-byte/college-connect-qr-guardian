@@ -106,3 +106,4 @@ One docs-only improvement per PR during December 2026:
 - [Student dashboard page — troubleshooting guide](docs/dec-2026-notes/028-student-dashboard-page-troubleshooting-guide.md) (2026-12-04)
 - [Teacher dashboard page — troubleshooting guide](docs/dec-2026-notes/029-teacher-dashboard-page-troubleshooting-guide.md) (2026-12-04)
 - [Parent dashboard page — troubleshooting guide](docs/dec-2026-notes/030-parent-dashboard-page-troubleshooting-guide.md) (2026-12-04)
+- [Shop dashboard page — troubleshooting guide](docs/dec-2026-notes/031-shop-dashboard-page-troubleshooting-guide.md) (2026-12-05)
