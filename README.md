@@ -115,3 +115,4 @@ One docs-only improvement per PR during December 2026:
 - [App entry component — troubleshooting guide](docs/dec-2026-notes/037-app-entry-component-troubleshooting-guide.md) (2026-12-05)
 - [Main entry point — troubleshooting guide](docs/dec-2026-notes/038-main-entry-point-troubleshooting-guide.md) (2026-12-05)
 - [UI tabs component — troubleshooting guide](docs/dec-2026-notes/039-ui-tabs-component-troubleshooting-guide.md) (2026-12-05)
+- [UI sidebar component — troubleshooting guide](docs/dec-2026-notes/040-ui-sidebar-component-troubleshooting-guide.md) (2026-12-06)
