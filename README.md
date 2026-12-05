@@ -109,3 +109,4 @@ One docs-only improvement per PR during December 2026:
 - [Shop dashboard page — troubleshooting guide](docs/dec-2026-notes/031-shop-dashboard-page-troubleshooting-guide.md) (2026-12-05)
 - [Landing page — troubleshooting guide](docs/dec-2026-notes/032-landing-page-troubleshooting-guide.md) (2026-12-05)
 - [Not found page — troubleshooting guide](docs/dec-2026-notes/033-not-found-page-troubleshooting-guide.md) (2026-12-05)
+- [Supabase client integration — troubleshooting guide](docs/dec-2026-notes/034-supabase-client-integration-troubleshooting-guide.md) (2026-12-05)
