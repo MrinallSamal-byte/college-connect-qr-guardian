@@ -113,3 +113,4 @@ One docs-only improvement per PR during December 2026:
 - [Toast hook — troubleshooting guide](docs/dec-2026-notes/035-toast-hook-troubleshooting-guide.md) (2026-12-05)
 - [Mobile detection hook — troubleshooting guide](docs/dec-2026-notes/036-mobile-detection-hook-troubleshooting-guide.md) (2026-12-05)
 - [App entry component — troubleshooting guide](docs/dec-2026-notes/037-app-entry-component-troubleshooting-guide.md) (2026-12-05)
+- [Main entry point — troubleshooting guide](docs/dec-2026-notes/038-main-entry-point-troubleshooting-guide.md) (2026-12-05)
