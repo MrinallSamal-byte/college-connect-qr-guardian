@@ -39,3 +39,4 @@ Documentation improvement series (docs-only PRs). Each entry is one merged PR fr
 - 2026-12-05: Add not found page troubleshooting guide note (Dec 2026 docs #033).
 - 2026-12-05: Add supabase client integration troubleshooting guide note (Dec 2026 docs #034).
 - 2026-12-05: Add toast hook troubleshooting guide note (Dec 2026 docs #035).
+- 2026-12-05: Add mobile detection hook troubleshooting guide note (Dec 2026 docs #036).
