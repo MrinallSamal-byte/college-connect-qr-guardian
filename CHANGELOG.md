@@ -50,3 +50,4 @@ Documentation improvement series (docs-only PRs). Each entry is one merged PR fr
 - 2026-12-06: Add leaderboard card accessibility checklist note (Dec 2026 docs #044).
 - 2026-12-06: Add dashboard navigation accessibility checklist note (Dec 2026 docs #045).
 - 2026-12-06: Add resources section accessibility checklist note (Dec 2026 docs #046).
+- 2026-12-06: Add role card selector accessibility checklist note (Dec 2026 docs #047).
