@@ -120,3 +120,4 @@ One docs-only improvement per PR during December 2026:
 - [QR generator — accessibility checklist](docs/dec-2026-notes/042-qr-generator-accessibility-checklist.md) (2026-12-06)
 - [CollegeCoin display — accessibility checklist](docs/dec-2026-notes/043-collegecoin-display-accessibility-checklist.md) (2026-12-06)
 - [Leaderboard card — accessibility checklist](docs/dec-2026-notes/044-leaderboard-card-accessibility-checklist.md) (2026-12-06)
+- [Dashboard navigation — accessibility checklist](docs/dec-2026-notes/045-dashboard-navigation-accessibility-checklist.md) (2026-12-06)
