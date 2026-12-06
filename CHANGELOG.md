@@ -46,3 +46,4 @@ Documentation improvement series (docs-only PRs). Each entry is one merged PR fr
 - 2026-12-06: Add ui sidebar component troubleshooting guide note (Dec 2026 docs #040).
 - 2026-12-06: Add attendance scanner accessibility checklist note (Dec 2026 docs #041).
 - 2026-12-06: Add qr generator accessibility checklist note (Dec 2026 docs #042).
+- 2026-12-06: Add collegecoin display accessibility checklist note (Dec 2026 docs #043).
