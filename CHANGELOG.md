@@ -58,3 +58,4 @@ Documentation improvement series (docs-only PRs). Each entry is one merged PR fr
 - 2026-12-07: Add landing page accessibility checklist note (Dec 2026 docs #052).
 - 2026-12-07: Add not found page accessibility checklist note (Dec 2026 docs #053).
 - 2026-12-07: Add supabase client integration accessibility checklist note (Dec 2026 docs #054).
+- 2026-12-07: Add toast hook accessibility checklist note (Dec 2026 docs #055).
