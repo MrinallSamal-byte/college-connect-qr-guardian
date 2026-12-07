@@ -129,3 +129,4 @@ One docs-only improvement per PR during December 2026:
 - [Shop dashboard page — accessibility checklist](docs/dec-2026-notes/051-shop-dashboard-page-accessibility-checklist.md) (2026-12-07)
 - [Landing page — accessibility checklist](docs/dec-2026-notes/052-landing-page-accessibility-checklist.md) (2026-12-07)
 - [Not found page — accessibility checklist](docs/dec-2026-notes/053-not-found-page-accessibility-checklist.md) (2026-12-07)
+- [Supabase client integration — accessibility checklist](docs/dec-2026-notes/054-supabase-client-integration-accessibility-checklist.md) (2026-12-07)
