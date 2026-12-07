@@ -55,3 +55,4 @@ Documentation improvement series (docs-only PRs). Each entry is one merged PR fr
 - 2026-12-07: Add teacher dashboard page accessibility checklist note (Dec 2026 docs #049).
 - 2026-12-07: Add parent dashboard page accessibility checklist note (Dec 2026 docs #050).
 - 2026-12-07: Add shop dashboard page accessibility checklist note (Dec 2026 docs #051).
+- 2026-12-07: Add landing page accessibility checklist note (Dec 2026 docs #052).
