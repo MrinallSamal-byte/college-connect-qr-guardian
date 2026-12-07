@@ -125,3 +125,4 @@ One docs-only improvement per PR during December 2026:
 - [Role card selector — accessibility checklist](docs/dec-2026-notes/047-role-card-selector-accessibility-checklist.md) (2026-12-06)
 - [Student dashboard page — accessibility checklist](docs/dec-2026-notes/048-student-dashboard-page-accessibility-checklist.md) (2026-12-07)
 - [Teacher dashboard page — accessibility checklist](docs/dec-2026-notes/049-teacher-dashboard-page-accessibility-checklist.md) (2026-12-07)
+- [Parent dashboard page — accessibility checklist](docs/dec-2026-notes/050-parent-dashboard-page-accessibility-checklist.md) (2026-12-07)
