@@ -127,3 +127,4 @@ One docs-only improvement per PR during December 2026:
 - [Teacher dashboard page — accessibility checklist](docs/dec-2026-notes/049-teacher-dashboard-page-accessibility-checklist.md) (2026-12-07)
 - [Parent dashboard page — accessibility checklist](docs/dec-2026-notes/050-parent-dashboard-page-accessibility-checklist.md) (2026-12-07)
 - [Shop dashboard page — accessibility checklist](docs/dec-2026-notes/051-shop-dashboard-page-accessibility-checklist.md) (2026-12-07)
+- [Landing page — accessibility checklist](docs/dec-2026-notes/052-landing-page-accessibility-checklist.md) (2026-12-07)
