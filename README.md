@@ -139,3 +139,4 @@ One docs-only improvement per PR during December 2026:
 - [Attendance scanner — testing notes](docs/dec-2026-notes/061-attendance-scanner-testing-notes.md) (2026-12-08)
 - [QR generator — testing notes](docs/dec-2026-notes/062-qr-generator-testing-notes.md) (2026-12-08)
 - [CollegeCoin display — testing notes](docs/dec-2026-notes/063-collegecoin-display-testing-notes.md) (2026-12-08)
+- [Leaderboard card — testing notes](docs/dec-2026-notes/064-leaderboard-card-testing-notes.md) (2026-12-09)
