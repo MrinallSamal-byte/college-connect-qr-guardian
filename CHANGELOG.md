@@ -65,3 +65,4 @@ Documentation improvement series (docs-only PRs). Each entry is one merged PR fr
 - 2026-12-08: Add ui tabs component accessibility checklist note (Dec 2026 docs #059).
 - 2026-12-08: Add ui sidebar component accessibility checklist note (Dec 2026 docs #060).
 - 2026-12-08: Add attendance scanner testing notes note (Dec 2026 docs #061).
+- 2026-12-08: Add qr generator testing notes note (Dec 2026 docs #062).
