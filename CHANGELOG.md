@@ -79,3 +79,4 @@ Documentation improvement series (docs-only PRs). Each entry is one merged PR fr
 - 2026-12-10: Add not found page testing notes note (Dec 2026 docs #073).
 - 2026-12-10: Add supabase client integration testing notes note (Dec 2026 docs #074).
 - 2026-12-10: Add toast hook testing notes note (Dec 2026 docs #075).
+- 2026-12-10: Add mobile detection hook testing notes note (Dec 2026 docs #076).
