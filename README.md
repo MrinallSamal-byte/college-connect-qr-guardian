@@ -155,3 +155,4 @@ One docs-only improvement per PR during December 2026:
 - [App entry component — testing notes](docs/dec-2026-notes/077-app-entry-component-testing-notes.md) (2026-12-10)
 - [Main entry point — testing notes](docs/dec-2026-notes/078-main-entry-point-testing-notes.md) (2026-12-10)
 - [UI tabs component — testing notes](docs/dec-2026-notes/079-ui-tabs-component-testing-notes.md) (2026-12-10)
+- [UI sidebar component — testing notes](docs/dec-2026-notes/080-ui-sidebar-component-testing-notes.md) (2026-12-10)
