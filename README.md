@@ -150,3 +150,4 @@ One docs-only improvement per PR during December 2026:
 - [Landing page — testing notes](docs/dec-2026-notes/072-landing-page-testing-notes.md) (2026-12-09)
 - [Not found page — testing notes](docs/dec-2026-notes/073-not-found-page-testing-notes.md) (2026-12-10)
 - [Supabase client integration — testing notes](docs/dec-2026-notes/074-supabase-client-integration-testing-notes.md) (2026-12-10)
+- [Toast hook — testing notes](docs/dec-2026-notes/075-toast-hook-testing-notes.md) (2026-12-10)
