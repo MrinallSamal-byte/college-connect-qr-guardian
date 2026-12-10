@@ -152,3 +152,4 @@ One docs-only improvement per PR during December 2026:
 - [Supabase client integration — testing notes](docs/dec-2026-notes/074-supabase-client-integration-testing-notes.md) (2026-12-10)
 - [Toast hook — testing notes](docs/dec-2026-notes/075-toast-hook-testing-notes.md) (2026-12-10)
 - [Mobile detection hook — testing notes](docs/dec-2026-notes/076-mobile-detection-hook-testing-notes.md) (2026-12-10)
+- [App entry component — testing notes](docs/dec-2026-notes/077-app-entry-component-testing-notes.md) (2026-12-10)
