@@ -92,3 +92,4 @@ Documentation improvement series (docs-only PRs). Each entry is one merged PR fr
 - 2026-12-11: Add resources section maintenance checklist note (Dec 2026 docs #086).
 - 2026-12-11: Add role card selector maintenance checklist note (Dec 2026 docs #087).
 - 2026-12-11: Add student dashboard page maintenance checklist note (Dec 2026 docs #088).
+- 2026-12-12: Add teacher dashboard page maintenance checklist note (Dec 2026 docs #089).
