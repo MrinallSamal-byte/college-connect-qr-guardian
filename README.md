@@ -80,3 +80,4 @@ One docs-only improvement per PR during December 2026:
 - [QR generator — operations handbook](docs/dec-2026-notes/002-qr-generator-operations-handbook.md) (2026-12-01)
 - [CollegeCoin display — operations handbook](docs/dec-2026-notes/003-collegecoin-display-operations-handbook.md) (2026-12-01)
 - [Leaderboard card — operations handbook](docs/dec-2026-notes/004-leaderboard-card-operations-handbook.md) (2026-12-01)
+- [Dashboard navigation — operations handbook](docs/dec-2026-notes/005-dashboard-navigation-operations-handbook.md) (2026-12-01)
