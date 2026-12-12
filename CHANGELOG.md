@@ -99,3 +99,4 @@ Documentation improvement series (docs-only PRs). Each entry is one merged PR fr
 - 2026-12-12: Add not found page maintenance checklist note (Dec 2026 docs #093).
 - 2026-12-12: Add supabase client integration maintenance checklist note (Dec 2026 docs #094).
 - 2026-12-12: Add toast hook maintenance checklist note (Dec 2026 docs #095).
+- 2026-12-12: Add mobile detection hook maintenance checklist note (Dec 2026 docs #096).
