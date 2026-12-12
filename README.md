@@ -85,3 +85,4 @@ One docs-only improvement per PR during December 2026:
 - [Role card selector — operations handbook](docs/dec-2026-notes/007-role-card-selector-operations-handbook.md) (2026-12-02)
 - [Student dashboard page — operations handbook](docs/dec-2026-notes/008-student-dashboard-page-operations-handbook.md) (2026-12-02)
 - [Teacher dashboard page — operations handbook](docs/dec-2026-notes/009-teacher-dashboard-page-operations-handbook.md) (2026-12-02)
+- [Parent dashboard page — operations handbook](docs/dec-2026-notes/010-parent-dashboard-page-operations-handbook.md) (2026-12-02)
