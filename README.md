@@ -166,3 +166,4 @@ One docs-only improvement per PR during December 2026:
 - [Student dashboard page — maintenance checklist](docs/dec-2026-notes/088-student-dashboard-page-maintenance-checklist.md) (2026-12-11)
 - [Teacher dashboard page — maintenance checklist](docs/dec-2026-notes/089-teacher-dashboard-page-maintenance-checklist.md) (2026-12-12)
 - [Parent dashboard page — maintenance checklist](docs/dec-2026-notes/090-parent-dashboard-page-maintenance-checklist.md) (2026-12-12)
+- [Shop dashboard page — maintenance checklist](docs/dec-2026-notes/091-shop-dashboard-page-maintenance-checklist.md) (2026-12-12)
