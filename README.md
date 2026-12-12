@@ -90,3 +90,4 @@ One docs-only improvement per PR during December 2026:
 - [Landing page — operations handbook](docs/dec-2026-notes/012-landing-page-operations-handbook.md) (2026-12-02)
 - [Not found page — operations handbook](docs/dec-2026-notes/013-not-found-page-operations-handbook.md) (2026-12-02)
 - [Supabase client integration — operations handbook](docs/dec-2026-notes/014-supabase-client-integration-operations-handbook.md) (2026-12-02)
+- [Toast hook — operations handbook](docs/dec-2026-notes/015-toast-hook-operations-handbook.md) (2026-12-03)
