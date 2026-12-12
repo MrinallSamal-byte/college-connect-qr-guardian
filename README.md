@@ -71,3 +71,9 @@ Yes, you can!
 To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
 
 Read more here: [Setting up a custom domain](https://docs.lovable.dev/tips-tricks/custom-domain#step-by-step-guide)
+
+## December 2026 documentation notes
+
+One docs-only improvement per PR during December 2026:
+
+- [Attendance scanner — operations handbook](docs/dec-2026-notes/001-attendance-scanner-operations-handbook.md) (2026-12-01)
