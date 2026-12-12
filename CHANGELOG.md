@@ -94,3 +94,4 @@ Documentation improvement series (docs-only PRs). Each entry is one merged PR fr
 - 2026-12-11: Add student dashboard page maintenance checklist note (Dec 2026 docs #088).
 - 2026-12-12: Add teacher dashboard page maintenance checklist note (Dec 2026 docs #089).
 - 2026-12-12: Add parent dashboard page maintenance checklist note (Dec 2026 docs #090).
+- 2026-12-12: Add shop dashboard page maintenance checklist note (Dec 2026 docs #091).
