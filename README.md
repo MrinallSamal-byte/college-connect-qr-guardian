@@ -99,3 +99,4 @@ One docs-only improvement per PR during December 2026:
 - [Attendance scanner — troubleshooting guide](docs/dec-2026-notes/021-attendance-scanner-troubleshooting-guide.md) (2026-12-03)
 - [QR generator — troubleshooting guide](docs/dec-2026-notes/022-qr-generator-troubleshooting-guide.md) (2026-12-03)
 - [CollegeCoin display — troubleshooting guide](docs/dec-2026-notes/023-collegecoin-display-troubleshooting-guide.md) (2026-12-04)
+- [Leaderboard card — troubleshooting guide](docs/dec-2026-notes/024-leaderboard-card-troubleshooting-guide.md) (2026-12-04)
