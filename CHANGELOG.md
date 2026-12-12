@@ -24,3 +24,4 @@ Documentation improvement series (docs-only PRs). Each entry is one merged PR fr
 - 2026-12-03: Add main entry point operations handbook note (Dec 2026 docs #018).
 - 2026-12-03: Add ui tabs component operations handbook note (Dec 2026 docs #019).
 - 2026-12-03: Add ui sidebar component operations handbook note (Dec 2026 docs #020).
+- 2026-12-03: Add attendance scanner troubleshooting guide note (Dec 2026 docs #021).
