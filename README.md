@@ -92,3 +92,4 @@ One docs-only improvement per PR during December 2026:
 - [Supabase client integration — operations handbook](docs/dec-2026-notes/014-supabase-client-integration-operations-handbook.md) (2026-12-02)
 - [Toast hook — operations handbook](docs/dec-2026-notes/015-toast-hook-operations-handbook.md) (2026-12-03)
 - [Mobile detection hook — operations handbook](docs/dec-2026-notes/016-mobile-detection-hook-operations-handbook.md) (2026-12-03)
+- [App entry component — operations handbook](docs/dec-2026-notes/017-app-entry-component-operations-handbook.md) (2026-12-03)
