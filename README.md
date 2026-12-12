@@ -78,3 +78,4 @@ One docs-only improvement per PR during December 2026:
 
 - [Attendance scanner — operations handbook](docs/dec-2026-notes/001-attendance-scanner-operations-handbook.md) (2026-12-01)
 - [QR generator — operations handbook](docs/dec-2026-notes/002-qr-generator-operations-handbook.md) (2026-12-01)
+- [CollegeCoin display — operations handbook](docs/dec-2026-notes/003-collegecoin-display-operations-handbook.md) (2026-12-01)
