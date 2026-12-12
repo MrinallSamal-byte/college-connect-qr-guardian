@@ -88,3 +88,4 @@ One docs-only improvement per PR during December 2026:
 - [Parent dashboard page — operations handbook](docs/dec-2026-notes/010-parent-dashboard-page-operations-handbook.md) (2026-12-02)
 - [Shop dashboard page — operations handbook](docs/dec-2026-notes/011-shop-dashboard-page-operations-handbook.md) (2026-12-02)
 - [Landing page — operations handbook](docs/dec-2026-notes/012-landing-page-operations-handbook.md) (2026-12-02)
+- [Not found page — operations handbook](docs/dec-2026-notes/013-not-found-page-operations-handbook.md) (2026-12-02)
