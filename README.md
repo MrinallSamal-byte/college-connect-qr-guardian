@@ -160,3 +160,4 @@ One docs-only improvement per PR during December 2026:
 - [QR generator — maintenance checklist](docs/dec-2026-notes/082-qr-generator-maintenance-checklist.md) (2026-12-11)
 - [CollegeCoin display — maintenance checklist](docs/dec-2026-notes/083-collegecoin-display-maintenance-checklist.md) (2026-12-11)
 - [Leaderboard card — maintenance checklist](docs/dec-2026-notes/084-leaderboard-card-maintenance-checklist.md) (2026-12-11)
+- [Dashboard navigation — maintenance checklist](docs/dec-2026-notes/085-dashboard-navigation-maintenance-checklist.md) (2026-12-11)
