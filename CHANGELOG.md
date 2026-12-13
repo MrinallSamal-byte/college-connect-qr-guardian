@@ -103,3 +103,4 @@ Documentation improvement series (docs-only PRs). Each entry is one merged PR fr
 - 2026-12-13: Add ui sidebar component maintenance checklist note (Dec 2026 docs #100).
 - 2026-12-13: Add app entry component maintenance checklist note (Dec 2026 docs #097).
 - 2026-12-13: Add main entry point maintenance checklist note (Dec 2026 docs #098).
+- 2026-12-13: Add ui tabs component maintenance checklist note (Dec 2026 docs #099).
