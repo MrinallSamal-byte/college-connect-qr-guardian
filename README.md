@@ -137,3 +137,4 @@ One docs-only improvement per PR during December 2026:
 - [UI tabs component — accessibility checklist](docs/dec-2026-notes/059-ui-tabs-component-accessibility-checklist.md) (2026-12-08)
 - [UI sidebar component — accessibility checklist](docs/dec-2026-notes/060-ui-sidebar-component-accessibility-checklist.md) (2026-12-08)
 - [Attendance scanner — testing notes](docs/dec-2026-notes/061-attendance-scanner-testing-notes.md) (2026-12-08)
+- [QR generator — testing notes](docs/dec-2026-notes/062-qr-generator-testing-notes.md) (2026-12-08)
