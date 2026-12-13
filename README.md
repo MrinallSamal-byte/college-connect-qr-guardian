@@ -149,3 +149,4 @@ One docs-only improvement per PR during December 2026:
 - [Shop dashboard page — testing notes](docs/dec-2026-notes/071-shop-dashboard-page-testing-notes.md) (2026-12-09)
 - [Landing page — testing notes](docs/dec-2026-notes/072-landing-page-testing-notes.md) (2026-12-09)
 - [Not found page — testing notes](docs/dec-2026-notes/073-not-found-page-testing-notes.md) (2026-12-10)
+- [Supabase client integration — testing notes](docs/dec-2026-notes/074-supabase-client-integration-testing-notes.md) (2026-12-10)
