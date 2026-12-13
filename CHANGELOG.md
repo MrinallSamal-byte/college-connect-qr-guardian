@@ -71,3 +71,4 @@ Documentation improvement series (docs-only PRs). Each entry is one merged PR fr
 - 2026-12-09: Add dashboard navigation testing notes note (Dec 2026 docs #065).
 - 2026-12-09: Add resources section testing notes note (Dec 2026 docs #066).
 - 2026-12-09: Add role card selector testing notes note (Dec 2026 docs #067).
+- 2026-12-09: Add student dashboard page testing notes note (Dec 2026 docs #068).
