@@ -133,3 +133,4 @@ One docs-only improvement per PR during December 2026:
 - [Toast hook — accessibility checklist](docs/dec-2026-notes/055-toast-hook-accessibility-checklist.md) (2026-12-07)
 - [Mobile detection hook — accessibility checklist](docs/dec-2026-notes/056-mobile-detection-hook-accessibility-checklist.md) (2026-12-08)
 - [App entry component — accessibility checklist](docs/dec-2026-notes/057-app-entry-component-accessibility-checklist.md) (2026-12-08)
+- [Main entry point — accessibility checklist](docs/dec-2026-notes/058-main-entry-point-accessibility-checklist.md) (2026-12-08)

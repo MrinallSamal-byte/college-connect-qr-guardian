@@ -61,3 +61,4 @@ Documentation improvement series (docs-only PRs). Each entry is one merged PR fr
 - 2026-12-07: Add toast hook accessibility checklist note (Dec 2026 docs #055).
 - 2026-12-08: Add mobile detection hook accessibility checklist note (Dec 2026 docs #056).
 - 2026-12-08: Add app entry component accessibility checklist note (Dec 2026 docs #057).
+- 2026-12-08: Add main entry point accessibility checklist note (Dec 2026 docs #058).
