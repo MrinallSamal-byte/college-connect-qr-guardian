@@ -142,3 +142,4 @@ One docs-only improvement per PR during December 2026:
 - [Leaderboard card — testing notes](docs/dec-2026-notes/064-leaderboard-card-testing-notes.md) (2026-12-09)
 - [Dashboard navigation — testing notes](docs/dec-2026-notes/065-dashboard-navigation-testing-notes.md) (2026-12-09)
 - [Resources section — testing notes](docs/dec-2026-notes/066-resources-section-testing-notes.md) (2026-12-09)
+- [Role card selector — testing notes](docs/dec-2026-notes/067-role-card-selector-testing-notes.md) (2026-12-09)
