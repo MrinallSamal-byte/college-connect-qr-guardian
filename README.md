@@ -144,3 +144,4 @@ One docs-only improvement per PR during December 2026:
 - [Resources section — testing notes](docs/dec-2026-notes/066-resources-section-testing-notes.md) (2026-12-09)
 - [Role card selector — testing notes](docs/dec-2026-notes/067-role-card-selector-testing-notes.md) (2026-12-09)
 - [Student dashboard page — testing notes](docs/dec-2026-notes/068-student-dashboard-page-testing-notes.md) (2026-12-09)
+- [Teacher dashboard page — testing notes](docs/dec-2026-notes/069-teacher-dashboard-page-testing-notes.md) (2026-12-09)
