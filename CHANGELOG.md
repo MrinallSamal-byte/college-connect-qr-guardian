@@ -82,3 +82,4 @@ Documentation improvement series (docs-only PRs). Each entry is one merged PR fr
 - 2026-12-10: Add mobile detection hook testing notes note (Dec 2026 docs #076).
 - 2026-12-10: Add app entry component testing notes note (Dec 2026 docs #077).
 - 2026-12-10: Add main entry point testing notes note (Dec 2026 docs #078).
+- 2026-12-10: Add ui tabs component testing notes note (Dec 2026 docs #079).
