@@ -103,3 +103,4 @@ One docs-only improvement per PR during December 2026:
 - [Dashboard navigation — troubleshooting guide](docs/dec-2026-notes/025-dashboard-navigation-troubleshooting-guide.md) (2026-12-04)
 - [Resources section — troubleshooting guide](docs/dec-2026-notes/026-resources-section-troubleshooting-guide.md) (2026-12-04)
 - [Role card selector — troubleshooting guide](docs/dec-2026-notes/027-role-card-selector-troubleshooting-guide.md) (2026-12-04)
+- [Student dashboard page — troubleshooting guide](docs/dec-2026-notes/028-student-dashboard-page-troubleshooting-guide.md) (2026-12-04)
