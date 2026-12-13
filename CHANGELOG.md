@@ -52,3 +52,4 @@ Documentation improvement series (docs-only PRs). Each entry is one merged PR fr
 - 2026-12-06: Add resources section accessibility checklist note (Dec 2026 docs #046).
 - 2026-12-06: Add role card selector accessibility checklist note (Dec 2026 docs #047).
 - 2026-12-07: Add student dashboard page accessibility checklist note (Dec 2026 docs #048).
+- 2026-12-07: Add teacher dashboard page accessibility checklist note (Dec 2026 docs #049).
