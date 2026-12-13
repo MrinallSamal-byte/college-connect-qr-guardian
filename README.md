@@ -147,3 +147,4 @@ One docs-only improvement per PR during December 2026:
 - [Teacher dashboard page — testing notes](docs/dec-2026-notes/069-teacher-dashboard-page-testing-notes.md) (2026-12-09)
 - [Parent dashboard page — testing notes](docs/dec-2026-notes/070-parent-dashboard-page-testing-notes.md) (2026-12-09)
 - [Shop dashboard page — testing notes](docs/dec-2026-notes/071-shop-dashboard-page-testing-notes.md) (2026-12-09)
+- [Landing page — testing notes](docs/dec-2026-notes/072-landing-page-testing-notes.md) (2026-12-09)
