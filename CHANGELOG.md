@@ -84,3 +84,4 @@ Documentation improvement series (docs-only PRs). Each entry is one merged PR fr
 - 2026-12-10: Add main entry point testing notes note (Dec 2026 docs #078).
 - 2026-12-10: Add ui tabs component testing notes note (Dec 2026 docs #079).
 - 2026-12-10: Add ui sidebar component testing notes note (Dec 2026 docs #080).
+- 2026-12-11: Add attendance scanner maintenance checklist note (Dec 2026 docs #081).
