@@ -87,3 +87,4 @@ Documentation improvement series (docs-only PRs). Each entry is one merged PR fr
 - 2026-12-11: Add attendance scanner maintenance checklist note (Dec 2026 docs #081).
 - 2026-12-11: Add qr generator maintenance checklist note (Dec 2026 docs #082).
 - 2026-12-11: Add collegecoin display maintenance checklist note (Dec 2026 docs #083).
+- 2026-12-11: Add leaderboard card maintenance checklist note (Dec 2026 docs #084).
