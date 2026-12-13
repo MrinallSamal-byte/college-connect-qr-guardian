@@ -132,3 +132,4 @@ One docs-only improvement per PR during December 2026:
 - [Supabase client integration — accessibility checklist](docs/dec-2026-notes/054-supabase-client-integration-accessibility-checklist.md) (2026-12-07)
 - [Toast hook — accessibility checklist](docs/dec-2026-notes/055-toast-hook-accessibility-checklist.md) (2026-12-07)
 - [Mobile detection hook — accessibility checklist](docs/dec-2026-notes/056-mobile-detection-hook-accessibility-checklist.md) (2026-12-08)
+- [App entry component — accessibility checklist](docs/dec-2026-notes/057-app-entry-component-accessibility-checklist.md) (2026-12-08)
