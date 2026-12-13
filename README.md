@@ -172,3 +172,4 @@ One docs-only improvement per PR during December 2026:
 - [Supabase client integration — maintenance checklist](docs/dec-2026-notes/094-supabase-client-integration-maintenance-checklist.md) (2026-12-12)
 - [Toast hook — maintenance checklist](docs/dec-2026-notes/095-toast-hook-maintenance-checklist.md) (2026-12-12)
 - [Mobile detection hook — maintenance checklist](docs/dec-2026-notes/096-mobile-detection-hook-maintenance-checklist.md) (2026-12-12)
+- [UI sidebar component — maintenance checklist](docs/dec-2026-notes/100-ui-sidebar-component-maintenance-checklist.md) (2026-12-13)
