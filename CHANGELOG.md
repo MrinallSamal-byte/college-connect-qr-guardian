@@ -44,3 +44,4 @@ Documentation improvement series (docs-only PRs). Each entry is one merged PR fr
 - 2026-12-05: Add main entry point troubleshooting guide note (Dec 2026 docs #038).
 - 2026-12-05: Add ui tabs component troubleshooting guide note (Dec 2026 docs #039).
 - 2026-12-06: Add ui sidebar component troubleshooting guide note (Dec 2026 docs #040).
+- 2026-12-06: Add attendance scanner accessibility checklist note (Dec 2026 docs #041).
