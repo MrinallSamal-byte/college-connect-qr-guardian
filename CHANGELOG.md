@@ -35,3 +35,4 @@ Documentation improvement series (docs-only PRs). Each entry is one merged PR fr
 - 2026-12-04: Add teacher dashboard page troubleshooting guide note (Dec 2026 docs #029).
 - 2026-12-04: Add parent dashboard page troubleshooting guide note (Dec 2026 docs #030).
 - 2026-12-05: Add shop dashboard page troubleshooting guide note (Dec 2026 docs #031).
+- 2026-12-05: Add landing page troubleshooting guide note (Dec 2026 docs #032).
