@@ -165,3 +165,4 @@ One docs-only improvement per PR during December 2026:
 - [Role card selector — maintenance checklist](docs/dec-2026-notes/087-role-card-selector-maintenance-checklist.md) (2026-12-11)
 - [Student dashboard page — maintenance checklist](docs/dec-2026-notes/088-student-dashboard-page-maintenance-checklist.md) (2026-12-11)
 - [Teacher dashboard page — maintenance checklist](docs/dec-2026-notes/089-teacher-dashboard-page-maintenance-checklist.md) (2026-12-12)
+- [Parent dashboard page — maintenance checklist](docs/dec-2026-notes/090-parent-dashboard-page-maintenance-checklist.md) (2026-12-12)
