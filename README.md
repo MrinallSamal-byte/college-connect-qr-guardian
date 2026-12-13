@@ -134,3 +134,4 @@ One docs-only improvement per PR during December 2026:
 - [Mobile detection hook — accessibility checklist](docs/dec-2026-notes/056-mobile-detection-hook-accessibility-checklist.md) (2026-12-08)
 - [App entry component — accessibility checklist](docs/dec-2026-notes/057-app-entry-component-accessibility-checklist.md) (2026-12-08)
 - [Main entry point — accessibility checklist](docs/dec-2026-notes/058-main-entry-point-accessibility-checklist.md) (2026-12-08)
+- [UI tabs component — accessibility checklist](docs/dec-2026-notes/059-ui-tabs-component-accessibility-checklist.md) (2026-12-08)
