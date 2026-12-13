@@ -112,3 +112,4 @@ One docs-only improvement per PR during December 2026:
 - [Supabase client integration — troubleshooting guide](docs/dec-2026-notes/034-supabase-client-integration-troubleshooting-guide.md) (2026-12-05)
 - [Toast hook — troubleshooting guide](docs/dec-2026-notes/035-toast-hook-troubleshooting-guide.md) (2026-12-05)
 - [Mobile detection hook — troubleshooting guide](docs/dec-2026-notes/036-mobile-detection-hook-troubleshooting-guide.md) (2026-12-05)
+- [App entry component — troubleshooting guide](docs/dec-2026-notes/037-app-entry-component-troubleshooting-guide.md) (2026-12-05)
