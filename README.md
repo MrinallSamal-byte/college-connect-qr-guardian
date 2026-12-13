@@ -169,3 +169,4 @@ One docs-only improvement per PR during December 2026:
 - [Shop dashboard page — maintenance checklist](docs/dec-2026-notes/091-shop-dashboard-page-maintenance-checklist.md) (2026-12-12)
 - [Landing page — maintenance checklist](docs/dec-2026-notes/092-landing-page-maintenance-checklist.md) (2026-12-12)
 - [Not found page — maintenance checklist](docs/dec-2026-notes/093-not-found-page-maintenance-checklist.md) (2026-12-12)
+- [Supabase client integration — maintenance checklist](docs/dec-2026-notes/094-supabase-client-integration-maintenance-checklist.md) (2026-12-12)
