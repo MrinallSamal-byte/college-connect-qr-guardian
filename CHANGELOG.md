@@ -48,3 +48,4 @@ Documentation improvement series (docs-only PRs). Each entry is one merged PR fr
 - 2026-12-06: Add qr generator accessibility checklist note (Dec 2026 docs #042).
 - 2026-12-06: Add collegecoin display accessibility checklist note (Dec 2026 docs #043).
 - 2026-12-06: Add leaderboard card accessibility checklist note (Dec 2026 docs #044).
+- 2026-12-06: Add dashboard navigation accessibility checklist note (Dec 2026 docs #045).
