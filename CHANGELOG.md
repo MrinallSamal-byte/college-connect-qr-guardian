@@ -68,3 +68,4 @@ Documentation improvement series (docs-only PRs). Each entry is one merged PR fr
 - 2026-12-08: Add qr generator testing notes note (Dec 2026 docs #062).
 - 2026-12-08: Add collegecoin display testing notes note (Dec 2026 docs #063).
 - 2026-12-09: Add leaderboard card testing notes note (Dec 2026 docs #064).
+- 2026-12-09: Add dashboard navigation testing notes note (Dec 2026 docs #065).
