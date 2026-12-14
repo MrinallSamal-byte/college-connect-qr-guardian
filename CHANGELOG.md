@@ -101,3 +101,4 @@ Documentation improvement series (docs-only PRs). Each entry is one merged PR fr
 - 2026-12-12: Add toast hook maintenance checklist note (Dec 2026 docs #095).
 - 2026-12-12: Add mobile detection hook maintenance checklist note (Dec 2026 docs #096).
 - 2026-12-13: Add ui sidebar component maintenance checklist note (Dec 2026 docs #100).
+- 2026-12-13: Add app entry component maintenance checklist note (Dec 2026 docs #097).

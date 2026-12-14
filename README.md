@@ -173,3 +173,4 @@ One docs-only improvement per PR during December 2026:
 - [Toast hook — maintenance checklist](docs/dec-2026-notes/095-toast-hook-maintenance-checklist.md) (2026-12-12)
 - [Mobile detection hook — maintenance checklist](docs/dec-2026-notes/096-mobile-detection-hook-maintenance-checklist.md) (2026-12-12)
 - [UI sidebar component — maintenance checklist](docs/dec-2026-notes/100-ui-sidebar-component-maintenance-checklist.md) (2026-12-13)
+- [App entry component — maintenance checklist](docs/dec-2026-notes/097-app-entry-component-maintenance-checklist.md) (2026-12-13)
